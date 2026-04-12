@@ -32,7 +32,7 @@ const Count=() => {
 
             <button onClick={() => btnDecrease()} className="text-2xl font-bold border-2 border-green-500 rounded-2xl mt-4 p-2 ml-3">Decrease</button>
 
-            {openText && <p className="text-3xl text-yellow-500 mt-[30px]"> Hello </p>}
+            {openText && <p className="text-3xl text-yellow-500 mt-[30px]"> Welcome </p>}
 
             <button onClick={() => textFunction()} className="text-2xl border-2 border-red-500 mt-[20px]">Click and see</button>
         </div>
