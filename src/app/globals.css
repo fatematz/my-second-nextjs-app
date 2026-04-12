@@ -1,6 +1,11 @@
 @import "tailwindcss";
 @plugin "daisyui";
 
+.container{
+  max-width: 1350px;
+  margin: 0 auto;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;

@@ -10,7 +10,7 @@ const FoodPage=async () => {
         <div>
             <h1 className="text-2xl"> length: {foodCards.length} </h1>
             
-                <div className="">
+                <div className="grid grid-cols-3 gap-4 container py-40">
                 {
                     foodCards.map(food=> <FoodCard key={food.id} food={food} ></FoodCard>)
                 }
