@@ -7,13 +7,7 @@ const Navbar = () => {
 
     const links = (
         <>
-            <li>
-                <Link
-                    href='/'
-                    className={
-                        PathName === '/' ? 'border-b-2 border-pink-500' : ''
-                    }
-                >
+            <li><Link href='/'className={PathName === '/' ? 'border-b-2 border-pink-500' : ''}>
                     Home
                 </Link>
             </li>
@@ -41,6 +35,18 @@ const Navbar = () => {
                     Users
                 </Link>
             </li>
+             <li>
+                <Link
+                    href='/users'
+                    className={
+                        PathName === '/userCart'
+                            ? 'border-b-2 border-pink-500'
+                            : ''
+                    }
+                >
+                    User Cart
+                </Link>
+            </li>
             <li>
                 <Link
                     href='/foods'
@@ -50,7 +56,31 @@ const Navbar = () => {
                             : ''
                     }
                 >
-                    Foods
+                   Foods 
+                </Link>
+        </li>
+        <li>
+                <Link
+                    href='/cart'
+                    className={
+                        PathName === '/cart'
+                            ? 'border-b-2 border-pink-500'
+                            : ''
+                    }
+                >
+                   Food Cart
+                </Link>
+            </li>
+              <li>
+                <Link
+                    href='/dashboard'
+                    className={
+                        PathName === '/dashboard'
+                            ? 'border-b-2 border-pink-500'
+                            : ''
+                    }
+                >
+                   Dashboard
                 </Link>
             </li>
         </>

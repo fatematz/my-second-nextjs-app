@@ -10,6 +10,7 @@ const FoodDetails=async ({params}) => {
 
     const res=await fetch(`https://phi-lab-server.vercel.app/api/v1/lab/foods/${foodID}`)
     const data=await res.json();
+    console.log( data )
     const {dish_name, image_link, main_ingredients }=data.data
     // console.log( food, "hello" )
     return (
